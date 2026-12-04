@@ -62,8 +62,29 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>Kabinet komt met wet die politie online meer gegevens laat verzamelen</title>
+      <description>Het kabinet heeft een wetsvoorstel naar de Tweede Kamer gestuurd dat politie online meer gegevens laat verzamelen en de ...</description>
+      <link>https://www.security.nl/posting/964455/Kabinet+komt+met+wet+die+politie+online+meer+gegevens+laat+verzamelen?channel=rss</link>
+      <guid>https://www.security.nl/posting/964455/Kabinet+komt+met+wet+die+politie+online+meer+gegevens+laat+verzamelen</guid>
+      <pubDate>Fri, 04 Dec 2026 14:48:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Brave biedt desktopgebruikers twintig gratis e-mail-aliassen</title>
+      <description>De makers van de Brave-browser bieden desktopgebruikers voortaan de mogelijkheid om twintig gratis e-mail-aliassen te ...</description>
+      <link>https://www.security.nl/posting/964452/Brave+biedt+desktopgebruikers+twintig+gratis+e-mail-aliassen?channel=rss</link>
+      <guid>https://www.security.nl/posting/964452/Brave+biedt+desktopgebruikers+twintig+gratis+e-mail-aliassen</guid>
+      <pubDate>Fri, 04 Dec 2026 14:27:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>JetBrains TeamCity-lek dag na uitkomen patch misbruikt bij aanvallen</title>
+      <description>Een kritieke kwetsbaarheid in TeamCity is een dag na het uitkomen van de patch misbruikt bij aanvallen, zo meldt ...</description>
+      <link>https://www.security.nl/posting/964449/JetBrains+TeamCity-lek+dag+na+uitkomen+patch+misbruikt+bij+aanvallen?channel=rss</link>
+      <guid>https://www.security.nl/posting/964449/JetBrains+TeamCity-lek+dag+na+uitkomen+patch+misbruikt+bij+aanvallen</guid>
+      <pubDate>Fri, 04 Dec 2026 14:19:40 +0100</pubDate>
+    </item>
+    <item>
       <title>Google Chrome zegt binnenkort vertrouwen op in P-256 CA keys</title>
-      <description>Google Chrome zal binnenkort geen certificaten meer vertrouwen die gebruikmaken van een ECDSA P-256 key. Websites hebben tot 15 ...</description>
+      <description>Google Chrome zal binnenkort geen certificaten meer vertrouwen die zijn uitgegeven door certificaatautoriteiten (CA's) die ...</description>
       <link>https://www.security.nl/posting/964420/Google+Chrome+zegt+binnenkort+vertrouwen+op+in+P-256+CA+keys?channel=rss</link>
       <guid>https://www.security.nl/posting/964420/Google+Chrome+zegt+binnenkort+vertrouwen+op+in+P-256+CA+keys</guid>
       <pubDate>Fri, 04 Dec 2026 12:23:00 +0100</pubDate>
@@ -74,27 +95,6 @@
       <link>https://www.security.nl/posting/964401/Forumsoftware+vBulletin+komt+met+patch+voor+kritiek+vBulletin2Shell-lek?channel=rss</link>
       <guid>https://www.security.nl/posting/964401/Forumsoftware+vBulletin+komt+met+patch+voor+kritiek+vBulletin2Shell-lek</guid>
       <pubDate>Fri, 04 Dec 2026 10:48:56 +0100</pubDate>
-    </item>
-    <item>
-      <title>Woolworths waarschuwt voor datalek met gegevens van 14 miljoen klanten</title>
-      <description> Supermarktketen Woolworths waarschuwt voor een groot datalek waarbij aanvallers toegang hebben gekregen tot de persoonlijke ...</description>
-      <link>https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten?channel=rss</link>
-      <guid>https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten</guid>
-      <pubDate>Fri, 04 Dec 2026 10:20:25 +0100</pubDate>
-    </item>
-    <item>
-      <title>Acronis meldt opnieuw misbruik van lek in backup-plug-in voor cPanel &amp; WHM</title>
-      <description>Leverancier van back-upsoftware Acronis waarschuwt dat een kwetsbaarheid in de Acronis backup-plug-in voor cPanel &amp; WHM wordt ...</description>
-      <link>https://www.security.nl/posting/964386/Acronis+meldt+opnieuw+misbruik+van+lek+in+backup-plug-in+voor+cPanel+%26+WHM?channel=rss</link>
-      <guid>https://www.security.nl/posting/964386/Acronis+meldt+opnieuw+misbruik+van+lek+in+backup-plug-in+voor+cPanel+%26+WHM</guid>
-      <pubDate>Fri, 04 Dec 2026 09:44:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Kritiek Linux Netfilter-lek laat aanvaller firewall rules omzeilen</title>
-      <description>Een kritieke kwetsbaarheid in het Netfilter-onderdeel van de Linux-kernel maakt het mogelijk voor aanvallers om firewalls rules ...</description>
-      <link>https://www.security.nl/posting/964383/Kritiek+Linux+Netfilter-lek+laat+aanvaller+firewall+rules+omzeilen?channel=rss</link>
-      <guid>https://www.security.nl/posting/964383/Kritiek+Linux+Netfilter-lek+laat+aanvaller+firewall+rules+omzeilen</guid>
-      <pubDate>Fri, 04 Dec 2026 09:28:57 +0100</pubDate>
     </item>
   </channel>
 </rss>
