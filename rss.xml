@@ -62,6 +62,20 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>Forumsoftware vBulletin komt met patch voor kritiek vBulletin2Shell-lek</title>
+      <description>Voor de populaire forumsoftware vBulletin zijn updates verschenen die een kritieke kwetsbaarheid verhelpen, met de naam ...</description>
+      <link>https://www.security.nl/posting/964401/Forumsoftware+vBulletin+komt+met+patch+voor+kritiek+vBulletin2Shell-lek?channel=rss</link>
+      <guid>https://www.security.nl/posting/964401/Forumsoftware+vBulletin+komt+met+patch+voor+kritiek+vBulletin2Shell-lek</guid>
+      <pubDate>Fri, 04 Dec 2026 10:48:56 +0100</pubDate>
+    </item>
+    <item>
+      <title>Woolworths waarschuwt voor datalek met gegevens van 14 miljoen klanten</title>
+      <description> Supermarktketen Woolworths waarschuwt voor een groot datalek waarbij aanvallers toegang hebben gekregen tot de persoonlijke ...</description>
+      <link>https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten?channel=rss</link>
+      <guid>https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten</guid>
+      <pubDate>Fri, 04 Dec 2026 10:20:25 +0100</pubDate>
+    </item>
+    <item>
       <title>Acronis meldt opnieuw misbruik van lek in backup-plug-in voor cPanel &amp; WHM</title>
       <description>Leverancier van back-upsoftware Acronis waarschuwt dat een kwetsbaarheid in de Acronis backup-plug-in voor cPanel &amp; WHM wordt ...</description>
       <link>https://www.security.nl/posting/964386/Acronis+meldt+opnieuw+misbruik+van+lek+in+backup-plug-in+voor+cPanel+%26+WHM?channel=rss</link>
@@ -81,20 +95,6 @@
       <link>https://www.security.nl/posting/964324/Transavia+en+Schiphol+kunnen+door+cyberaanval+geen+mails+versturen?channel=rss</link>
       <guid>https://www.security.nl/posting/964324/Transavia+en+Schiphol+kunnen+door+cyberaanval+geen+mails+versturen</guid>
       <pubDate>Thu, 03 Dec 2026 16:56:28 +0100</pubDate>
-    </item>
-    <item>
-      <title>'Kwart Nederlanders heeft met internet verbonden stofzuiger of koelkast'</title>
-      <description>Een kwart van de Nederlanders heeft een stofzuiger, koelkast of ander huishoudelijk apparaat dat met internet verbonden is, zo ...</description>
-      <link>https://www.security.nl/posting/964319/%27Kwart+Nederlanders+heeft+met+internet+verbonden+stofzuiger+of+koelkast%27?channel=rss</link>
-      <guid>https://www.security.nl/posting/964319/%27Kwart+Nederlanders+heeft+met+internet+verbonden+stofzuiger+of+koelkast%27</guid>
-      <pubDate>Thu, 03 Dec 2026 16:14:18 +0100</pubDate>
-    </item>
-    <item>
-      <title>Politie houdt via online onderzoek verdachten bankhelpdeskfraude aan</title>
-      <description>De politie heeft door middel van online onderzoek verschillende personen kunnen aanhouden die worden verdacht van grootschalige ...</description>
-      <link>https://www.security.nl/posting/964315/Politie+houdt+via+online+onderzoek+verdachten+bankhelpdeskfraude+aan?channel=rss</link>
-      <guid>https://www.security.nl/posting/964315/Politie+houdt+via+online+onderzoek+verdachten+bankhelpdeskfraude+aan</guid>
-      <pubDate>Thu, 03 Dec 2026 16:01:32 +0100</pubDate>
     </item>
   </channel>
 </rss>
