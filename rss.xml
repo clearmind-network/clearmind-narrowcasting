@@ -62,6 +62,20 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>FBI: veel AI-aanvallen maken misbruik van configuratiefouten</title>
+      <description>Bij veel aanvallen uitgevoerd door AI-frameworks wordt misbruik gemaakt van 'low-level' configuratiefouten, zo stelt de FBI. De ...</description>
+      <link>https://www.security.nl/posting/964727/FBI%3A+veel+AI-aanvallen+maken+misbruik+van+configuratiefouten?channel=rss</link>
+      <guid>https://www.security.nl/posting/964727/FBI%3A+veel+AI-aanvallen+maken+misbruik+van+configuratiefouten</guid>
+      <pubDate>Mon, 07 Dec 2026 15:07:11 +0100</pubDate>
+    </item>
+    <item>
+      <title>TeamViewer waarschuwt voor kritiek RCE-lek: 'Alle gebruikers direct updaten'</title>
+      <description>TeamViewer waarschuwt voor een kritieke kwetsbaarheid waardoor aanvallers op afstand code op kwetsbare systemen kunnen ...</description>
+      <link>https://www.security.nl/posting/964758/TeamViewer+waarschuwt+voor+kritiek+RCE-lek%3A+%27Alle+gebruikers+direct+updaten%27?channel=rss</link>
+      <guid>https://www.security.nl/posting/964758/TeamViewer+waarschuwt+voor+kritiek+RCE-lek%3A+%27Alle+gebruikers+direct+updaten%27</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:00 +0100</pubDate>
+    </item>
+    <item>
       <title>Maaltijdbezorgdienst DoorDash lekt gegevens van 274 miljoen gebruikers</title>
       <description>Maaltijdbezorgdienst DoorDash heeft de persoonlijke gegevens van 274 miljoen gebruikers gelekt. Het gaat e-mailadressen, namen, ...</description>
       <link>https://www.security.nl/posting/964749/Maaltijdbezorgdienst+DoorDash+lekt+gegevens+van+274+miljoen+gebruikers?channel=rss</link>
@@ -81,20 +95,6 @@
       <link>https://www.security.nl/posting/964728/LG+hervat+wereldwijde+productie+van+accu%27s+na+stillegging+door+cyberaanval?channel=rss</link>
       <guid>https://www.security.nl/posting/964728/LG+hervat+wereldwijde+productie+van+accu%27s+na+stillegging+door+cyberaanval</guid>
       <pubDate>Mon, 07 Dec 2026 12:18:14 +0100</pubDate>
-    </item>
-    <item>
-      <title>WordPress-sites gehackt via supplychain-aanval op plug-in-aanbieder</title>
-      <description>Een onbekend aantal WordPress-sites is gehackt via een supplychain-aanval op plug-in-aanbieder ExtendThemes. Aanvallers wisten ...</description>
-      <link>https://www.security.nl/posting/964725/WordPress-sites+gehackt+via+supplychain-aanval+op+plug-in-aanbieder?channel=rss</link>
-      <guid>https://www.security.nl/posting/964725/WordPress-sites+gehackt+via+supplychain-aanval+op+plug-in-aanbieder</guid>
-      <pubDate>Mon, 07 Dec 2026 11:41:37 +0100</pubDate>
-    </item>
-    <item>
-      <title>AP vreest dat AI voor nieuwe tweedeling in samenleving zorgt</title>
-      <description>De Autoriteit Persoonsgegevens (AP) maakt zich zorgen over de ontwikkeling en het gebruik van AI en stelt dat dit tot een ...</description>
-      <link>https://www.security.nl/posting/964712/AP+vreest+dat+AI+voor+nieuwe+tweedeling+in+samenleving+zorgt?channel=rss</link>
-      <guid>https://www.security.nl/posting/964712/AP+vreest+dat+AI+voor+nieuwe+tweedeling+in+samenleving+zorgt</guid>
-      <pubDate>Mon, 07 Dec 2026 11:03:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
