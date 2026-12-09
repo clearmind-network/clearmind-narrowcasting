@@ -62,6 +62,27 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>Iis2bleed-lek laat aanvaller code op Microsoft IIS-servers uitvoeren</title>
+      <description>Een kwetsbaarheid in Windows die de naam iisbleed heeft gekregen laat ongeauthenticeerde aanvallers code op kwetsbare Microsoft ...</description>
+      <link>https://www.security.nl/posting/965042/Iis2bleed-lek+laat+aanvaller+code+op+Microsoft+IIS-servers+uitvoeren?channel=rss</link>
+      <guid>https://www.security.nl/posting/965042/Iis2bleed-lek+laat+aanvaller+code+op+Microsoft+IIS-servers+uitvoeren</guid>
+      <pubDate>Wed, 09 Dec 2026 13:20:21 +0100</pubDate>
+    </item>
+    <item>
+      <title>Nieuw Microsoft NemesIIS-lek nu al misbruikt bij aanvallen</title>
+      <description>Een beveiligingslek met de naam NemesIIS, waarvoor Microsoft gisterenavond beveiligingsupdates uitbracht, wordt nu al bij ...</description>
+      <link>https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen?channel=rss</link>
+      <guid>https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen</guid>
+      <pubDate>Wed, 09 Dec 2026 12:21:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Kan een bank je dwingen om hun app te gebruiken voor betalingen zonder een fatsoenlijk alternatief te bieden?</title>
+      <description>Juridische vraag: ING-klanten kunnen sinds oktober hun Wero-betalingen alleen nog bevestigen met de ING-app. De vertrouwde ING ...</description>
+      <link>https://www.security.nl/posting/965021/Kan+een+bank+je+dwingen+om+hun+app+te+gebruiken+voor+betalingen+zonder+een+fatsoenlijk+alternatief+te+bieden%3F?channel=rss</link>
+      <guid>https://www.security.nl/posting/965021/Kan+een+bank+je+dwingen+om+hun+app+te+gebruiken+voor+betalingen+zonder+een+fatsoenlijk+alternatief+te+bieden%3F</guid>
+      <pubDate>Wed, 09 Dec 2026 11:42:22 +0100</pubDate>
+    </item>
+    <item>
       <title>Google patcht ruim tweehonderd kwetsbaarheden in Chrome</title>
       <description>Google heeft updates voor Chrome uitgebracht waarmee ruim tweehonderd kwetsbaarheden in de browser worden verholpen. De in ...</description>
       <link>https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome?channel=rss</link>
@@ -74,27 +95,6 @@
       <link>https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0?channel=rss</link>
       <guid>https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0</guid>
       <pubDate>Wed, 09 Dec 2026 10:59:42 +0100</pubDate>
-    </item>
-    <item>
-      <title>Anthropic verbiedt gebruik van Claude voor het kraken van encryptie</title>
-      <description>AI-bedrijf Anthropic heeft het gebruik van Claude voor het kraken van encryptie verboden. Volgens de nieuwste algemene ...</description>
-      <link>https://www.security.nl/posting/964997/Anthropic+verbiedt+gebruik+van+Claude+voor+het+kraken+van+encryptie?channel=rss</link>
-      <guid>https://www.security.nl/posting/964997/Anthropic+verbiedt+gebruik+van+Claude+voor+het+kraken+van+encryptie</guid>
-      <pubDate>Wed, 09 Dec 2026 10:27:19 +0100</pubDate>
-    </item>
-    <item>
-      <title>Microsoft dichtte dit jaar recordaantal van 6600 beveiligingslekken</title>
-      <description>Microsoft heeft dit jaar een recordaantal van 6600 beveiligingslekken in Windows, Office en andere producten gedicht. Niet ...</description>
-      <link>https://www.security.nl/posting/964990/Microsoft+dichtte+dit+jaar+recordaantal+van+6600+beveiligingslekken?channel=rss</link>
-      <guid>https://www.security.nl/posting/964990/Microsoft+dichtte+dit+jaar+recordaantal+van+6600+beveiligingslekken</guid>
-      <pubDate>Wed, 09 Dec 2026 09:59:01 +0100</pubDate>
-    </item>
-    <item>
-      <title>UWV: AI raakt verschillende beroepen op Nederlandse arbeidsmarkt</title>
-      <description>Verschillende beroepen op de Nederlandse arbeidsmarkt worden geraakt door AI, zo stelt het UWV. Het gaat dan vooral om ...</description>
-      <link>https://www.security.nl/posting/964988/UWV%3A+AI+raakt+verschillende+beroepen+op+Nederlandse+arbeidsmarkt?channel=rss</link>
-      <guid>https://www.security.nl/posting/964988/UWV%3A+AI+raakt+verschillende+beroepen+op+Nederlandse+arbeidsmarkt</guid>
-      <pubDate>Wed, 09 Dec 2026 09:30:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
