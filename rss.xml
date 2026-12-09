@@ -62,11 +62,32 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>Oplichters doen zich op Instagram voor als Fraudehelpdesk</title>
+      <description>Oplichters doen zich op Instagram voor als de Fraudehelpdesk, waarbij mensen via privéberichten worden benaderd. Dat laat de ...</description>
+      <link>https://www.security.nl/posting/965080/Oplichters+doen+zich+op+Instagram+voor+als+Fraudehelpdesk?channel=rss</link>
+      <guid>https://www.security.nl/posting/965080/Oplichters+doen+zich+op+Instagram+voor+als+Fraudehelpdesk</guid>
+      <pubDate>Wed, 09 Dec 2026 14:50:27 +0100</pubDate>
+    </item>
+    <item>
+      <title>'Tientallen Nederlandse websites geïnfecteerd met ClickFix-code'</title>
+      <description>Tientallen Nederlandse websites, vooral van kleine ondernemers, zijn geïnfecteerd met ClickFix-code die bezoekers met malware ...</description>
+      <link>https://www.security.nl/posting/965073/%27Tientallen+Nederlandse+websites+ge%C3%AFnfecteerd+met+ClickFix-code%27?channel=rss</link>
+      <guid>https://www.security.nl/posting/965073/%27Tientallen+Nederlandse+websites+ge%C3%AFnfecteerd+met+ClickFix-code%27</guid>
+      <pubDate>Wed, 09 Dec 2026 14:20:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Kamervragen over het kraken van encryptie door AI-bedrijven</title>
+      <description>In de Tweede Kamer zijn vragen gesteld aan minister Van Weel van Justitie en Veiligheid, staatssecretaris Aerdts voor Digitale ...</description>
+      <link>https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven?channel=rss</link>
+      <guid>https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven</guid>
+      <pubDate>Wed, 09 Dec 2026 13:52:44 +0100</pubDate>
+    </item>
+    <item>
       <title>Iis2bleed-lek laat aanvaller code op Microsoft IIS-servers uitvoeren</title>
-      <description>Een kwetsbaarheid in Windows die de naam iisbleed heeft gekregen laat ongeauthenticeerde aanvallers code op kwetsbare Microsoft ...</description>
+      <description>Een kwetsbaarheid in Windows die de naam iis2bleed heeft gekregen laat ongeauthenticeerde aanvallers code op kwetsbare ...</description>
       <link>https://www.security.nl/posting/965042/Iis2bleed-lek+laat+aanvaller+code+op+Microsoft+IIS-servers+uitvoeren?channel=rss</link>
       <guid>https://www.security.nl/posting/965042/Iis2bleed-lek+laat+aanvaller+code+op+Microsoft+IIS-servers+uitvoeren</guid>
-      <pubDate>Wed, 09 Dec 2026 13:20:21 +0100</pubDate>
+      <pubDate>Wed, 09 Dec 2026 13:20:00 +0100</pubDate>
     </item>
     <item>
       <title>Nieuw Microsoft NemesIIS-lek nu al misbruikt bij aanvallen</title>
@@ -74,27 +95,6 @@
       <link>https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen?channel=rss</link>
       <guid>https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen</guid>
       <pubDate>Wed, 09 Dec 2026 12:21:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Kan een bank je dwingen om hun app te gebruiken voor betalingen zonder een fatsoenlijk alternatief te bieden?</title>
-      <description>Juridische vraag: ING-klanten kunnen sinds oktober hun Wero-betalingen alleen nog bevestigen met de ING-app. De vertrouwde ING ...</description>
-      <link>https://www.security.nl/posting/965021/Kan+een+bank+je+dwingen+om+hun+app+te+gebruiken+voor+betalingen+zonder+een+fatsoenlijk+alternatief+te+bieden%3F?channel=rss</link>
-      <guid>https://www.security.nl/posting/965021/Kan+een+bank+je+dwingen+om+hun+app+te+gebruiken+voor+betalingen+zonder+een+fatsoenlijk+alternatief+te+bieden%3F</guid>
-      <pubDate>Wed, 09 Dec 2026 11:42:22 +0100</pubDate>
-    </item>
-    <item>
-      <title>Google patcht ruim tweehonderd kwetsbaarheden in Chrome</title>
-      <description>Google heeft updates voor Chrome uitgebracht waarmee ruim tweehonderd kwetsbaarheden in de browser worden verholpen. De in ...</description>
-      <link>https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome?channel=rss</link>
-      <guid>https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome</guid>
-      <pubDate>Wed, 09 Dec 2026 11:34:41 +0100</pubDate>
-    </item>
-    <item>
-      <title>Europa bereikt vooralsnog geen akkoord over invoering chatcontrole 2.0</title>
-      <description>Europa heeft vooralsnog geen akkoord bereikt over de invoering van chatcontrole 2.0. Onderhandelingen tussen het Europees ...</description>
-      <link>https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0?channel=rss</link>
-      <guid>https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0</guid>
-      <pubDate>Wed, 09 Dec 2026 10:59:42 +0100</pubDate>
     </item>
   </channel>
 </rss>
