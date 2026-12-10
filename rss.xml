@@ -62,11 +62,25 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>Australische overheid deelt opname van telefonische phishingaanval</title>
+      <description>De Australische overheid heeft een opname van een telefonische phishingaanval gedeeld waar een bedrijf mee te maken kreeg en ...</description>
+      <link>https://www.security.nl/posting/965275/Australische+overheid+deelt+opname+van+telefonische+phishingaanval?channel=rss</link>
+      <guid>https://www.security.nl/posting/965275/Australische+overheid+deelt+opname+van+telefonische+phishingaanval</guid>
+      <pubDate>Thu, 10 Dec 2026 15:28:36 +0100</pubDate>
+    </item>
+    <item>
+      <title>Kamervragen over gebruik van open source binnen de overheid</title>
+      <description>In de Tweede Kamer zijn vragen aan staatssecretaris Aerdts voor Digitale Economie gesteld over het gebruik van open source en ...</description>
+      <link>https://www.security.nl/posting/965245/Kamervragen+over+gebruik+van+open+source+binnen+de+overheid?channel=rss</link>
+      <guid>https://www.security.nl/posting/965245/Kamervragen+over+gebruik+van+open+source+binnen+de+overheid</guid>
+      <pubDate>Thu, 10 Dec 2026 14:14:00 +0100</pubDate>
+    </item>
+    <item>
       <title>Cloudflare stopt met aanbieden van dns-dienst 1.1.1.1 in België</title>
       <description>Cloudflare stopt vanaf 2 januari met het aanbieden van dns-dienst 1.1.1.1 aan Belgische internetgebruikers. Een gerechtelijk ...</description>
       <link>https://www.security.nl/posting/965238/Cloudflare+stopt+met+aanbieden+van+dns-dienst+1_1_1_1+in+Belgi%C3%AB?channel=rss</link>
       <guid>https://www.security.nl/posting/965238/Cloudflare+stopt+met+aanbieden+van+dns-dienst+1_1_1_1+in+Belgi%C3%AB</guid>
-      <pubDate>Thu, 10 Dec 2026 13:38:07 +0100</pubDate>
+      <pubDate>Thu, 10 Dec 2026 13:38:00 +0100</pubDate>
     </item>
     <item>
       <title>OM eist celstraffen voor grootschalige cryptodiefstal bij Bitvavo-klanten</title>
@@ -81,20 +95,6 @@
       <link>https://www.security.nl/posting/965222/Fortinet+waarschuwt+voor+actief+misbruikt+beveiligingslek+in+FortiManager?channel=rss</link>
       <guid>https://www.security.nl/posting/965222/Fortinet+waarschuwt+voor+actief+misbruikt+beveiligingslek+in+FortiManager</guid>
       <pubDate>Thu, 10 Dec 2026 12:42:23 +0100</pubDate>
-    </item>
-    <item>
-      <title>EU-justitieministers kijken naar aanpak versleutelde berichten en bewaarplicht</title>
-      <description>Europese ministers van Justitie hebben onlangs uitgesproken dat toegang tot data cruciaal is voor de opsporing van misdrijven, ...</description>
-      <link>https://www.security.nl/posting/965221/EU-justitieministers+kijken+naar+aanpak+versleutelde+berichten+en+bewaarplicht?channel=rss</link>
-      <guid>https://www.security.nl/posting/965221/EU-justitieministers+kijken+naar+aanpak+versleutelde+berichten+en+bewaarplicht</guid>
-      <pubDate>Thu, 10 Dec 2026 12:29:06 +0100</pubDate>
-    </item>
-    <item>
-      <title>'35.000 Exchange-servers bevatten actief misbruikt beveiligingslek'</title>
-      <description>Zo'n 35.000 Microsoft Exchange-servers die online toegankelijk zijn, waaronder ruim achthonderd in Nederland,  bevatten een ...</description>
-      <link>https://www.security.nl/posting/965210/%2735_000+Exchange-servers+bevatten+actief+misbruikt+beveiligingslek%27?channel=rss</link>
-      <guid>https://www.security.nl/posting/965210/%2735_000+Exchange-servers+bevatten+actief+misbruikt+beveiligingslek%27</guid>
-      <pubDate>Thu, 10 Dec 2026 11:48:14 +0100</pubDate>
     </item>
   </channel>
 </rss>
