@@ -62,6 +62,20 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
+      <title>EU bereikt voorlopig akkoord over digitaal reisdocument op smartphone</title>
+      <description>Het Europees Parlement en de Raad van de Europese Unie hebben een voorlopig akkoord bereikt over de invoering van het Digital ...</description>
+      <link>https://www.security.nl/posting/965365/EU+bereikt+voorlopig+akkoord+over+digitaal+reisdocument+op+smartphone?channel=rss</link>
+      <guid>https://www.security.nl/posting/965365/EU+bereikt+voorlopig+akkoord+over+digitaal+reisdocument+op+smartphone</guid>
+      <pubDate>Fri, 11 Dec 2026 09:30:25 +0100</pubDate>
+    </item>
+    <item>
+      <title>Microsoft komt met noodpatch voor actief misbruikt IIS-lek</title>
+      <description>Microsoft heeft een noodpatch uitgebracht voor een kritiek lek in Microsoft Internet Information Services (IIS) waar aanvallers ...</description>
+      <link>https://www.security.nl/posting/965362/Microsoft+komt+met+noodpatch+voor+actief+misbruikt+IIS-lek?channel=rss</link>
+      <guid>https://www.security.nl/posting/965362/Microsoft+komt+met+noodpatch+voor+actief+misbruikt+IIS-lek</guid>
+      <pubDate>Fri, 11 Dec 2026 08:54:00 +0100</pubDate>
+    </item>
+    <item>
       <title>Palo Alto Networks waarschuwt voor misbruik van firewall-lek</title>
       <description>Aanvallers maken actief misbruik van een kwetsbaarheid in firewalls van Palo Alto Networks waardoor de apparaten zijn plat te ...</description>
       <link>https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss</link>
@@ -81,20 +95,6 @@
       <link>https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss</link>
       <guid>https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway</guid>
       <pubDate>Thu, 10 Dec 2026 16:45:40 +0100</pubDate>
-    </item>
-    <item>
-      <title>Boodschappenkaart Rode Kruis is week na cyberaanval weer te gebruiken</title>
-      <description>De boodschappenkaart van het Rode Kruis en de passen voor mantelzorgers in de gemeente Amsterdam zijn vanaf morgen weer te ...</description>
-      <link>https://www.security.nl/posting/965288/Boodschappenkaart+Rode+Kruis+is+week+na+cyberaanval+weer+te+gebruiken?channel=rss</link>
-      <guid>https://www.security.nl/posting/965288/Boodschappenkaart+Rode+Kruis+is+week+na+cyberaanval+weer+te+gebruiken</guid>
-      <pubDate>Thu, 10 Dec 2026 16:20:10 +0100</pubDate>
-    </item>
-    <item>
-      <title>Australische overheid deelt opname van telefonische phishingaanval</title>
-      <description>De Australische overheid heeft een opname van een telefonische phishingaanval gedeeld waar een bedrijf mee te maken kreeg en ...</description>
-      <link>https://www.security.nl/posting/965275/Australische+overheid+deelt+opname+van+telefonische+phishingaanval?channel=rss</link>
-      <guid>https://www.security.nl/posting/965275/Australische+overheid+deelt+opname+van+telefonische+phishingaanval</guid>
-      <pubDate>Thu, 10 Dec 2026 15:28:36 +0100</pubDate>
     </item>
   </channel>
 </rss>
