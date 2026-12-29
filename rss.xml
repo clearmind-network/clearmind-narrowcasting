@@ -62,39 +62,39 @@
       <pubDate>Tue, 22 Apr 2025 05:54:32 GMT</pubDate>
     </item>
     <item>
-      <title>Citrix gehackt via Apache-lek, gevoelige gegevens van klanten gestolen</title>
-      <description>Aanvallers hebben Citrix gehackt en daarbij gevoelige gegevens van klanten gestolen, zoals credentials, tokens, certificaten en ...</description>
-      <link>https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss</link>
-      <guid>https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen</guid>
-      <pubDate>Tue, 29 Dec 2026 11:01:00 +0100</pubDate>
+      <title>Datalek Visma Cash raakt salarisgegevens van Nederlanders</title>
+      <description>Door een datalek bij Visma Cash hebben aanvallers toegang gekregen tot de salarisgegevens van een onbekend aantal Nederlanders, ...</description>
+      <link>https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss</link>
+      <guid>https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders</guid>
+      <pubDate>Tue, 29 Dec 2026 17:32:10 +0100</pubDate>
     </item>
     <item>
-      <title>Nieuw-Zeeland adviseert contant geld in huis wegens cyberincidenten</title>
-      <description>De Nieuw-Zeelandse overheid adviseert burgers om wegens cyberincidenten en digitale verstoringen contant geld in huis te ...</description>
-      <link>https://www.security.nl/posting/967754/Nieuw-Zeeland+adviseert+contant+geld+in+huis+wegens+cyberincidenten?channel=rss</link>
-      <guid>https://www.security.nl/posting/967754/Nieuw-Zeeland+adviseert+contant+geld+in+huis+wegens+cyberincidenten</guid>
-      <pubDate>Tue, 29 Dec 2026 09:49:48 +0100</pubDate>
+      <title>Halo waarschuwt voor misbruik van lek in software voor it-dienstverleners</title>
+      <description>Softwarebedrijf Halo waarschuwt dat aanvallers actief misbruik maken van een kritieke kwetsbaarheid in HaloPSA, software voor ...</description>
+      <link>https://www.security.nl/posting/967876/Halo+waarschuwt+voor+misbruik+van+lek+in+software+voor+it-dienstverleners?channel=rss</link>
+      <guid>https://www.security.nl/posting/967876/Halo+waarschuwt+voor+misbruik+van+lek+in+software+voor+it-dienstverleners</guid>
+      <pubDate>Tue, 29 Dec 2026 17:10:24 +0100</pubDate>
     </item>
     <item>
-      <title>Klanten NIBC kunnen door storing niet bij bank inloggen - update</title>
-      <description>Klanten van de bank NIBC kunnen door een storing op dit moment niet bij de bank inloggen of een spaarrekening openen. "Op dit ...</description>
-      <link>https://www.security.nl/posting/967751/Klanten+NIBC+kunnen+door+storing+niet+bij+bank+inloggen+-+update?channel=rss</link>
-      <guid>https://www.security.nl/posting/967751/Klanten+NIBC+kunnen+door+storing+niet+bij+bank+inloggen+-+update</guid>
-      <pubDate>Tue, 29 Dec 2026 09:29:00 +0100</pubDate>
+      <title>Google getroffen door hack: code Gemini AI-modellen gestolen</title>
+      <description>Aanvallers hebben een systeem van Google gehackt en zo de code van twee Gemini AI-modellen kunnen stelen. Dat heeft het ...</description>
+      <link>https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss</link>
+      <guid>https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen</guid>
+      <pubDate>Tue, 29 Dec 2026 15:39:57 +0100</pubDate>
     </item>
     <item>
-      <title>Ayvens Bank laat klanten wegens 'verhoogde cyberactiviteit' niet inloggen</title>
-      <description>Klanten van de Ayvens Bank kunnen wegens 'verhoogde cyberactiviteit' bij de bank op dit moment niet inloggen. Ayvens heeft het ...</description>
-      <link>https://www.security.nl/posting/967750/Ayvens+Bank+laat+klanten+wegens+%27verhoogde+cyberactiviteit%27+niet+inloggen?channel=rss</link>
-      <guid>https://www.security.nl/posting/967750/Ayvens+Bank+laat+klanten+wegens+%27verhoogde+cyberactiviteit%27+niet+inloggen</guid>
-      <pubDate>Tue, 29 Dec 2026 09:22:47 +0100</pubDate>
+      <title>NCSC: onduidelijk of incidenten bij banken met elkaar verband houden</title>
+      <description>Het is op dit moment niet duidelijk of de incidenten bij verschillende Nederlandse banken, waar klanten niet kunnen inloggen en ...</description>
+      <link>https://www.security.nl/posting/967844/NCSC%3A+onduidelijk+of+incidenten+bij+banken+met+elkaar+verband+houden?channel=rss</link>
+      <guid>https://www.security.nl/posting/967844/NCSC%3A+onduidelijk+of+incidenten+bij+banken+met+elkaar+verband+houden</guid>
+      <pubDate>Tue, 29 Dec 2026 15:19:32 +0100</pubDate>
     </item>
     <item>
-      <title>Gemeenten kunnen door security-incident bij BNG geen uitkeringen uitbetalen</title>
-      <description>Verschillende Nederlandse gemeenten kunnen door een security-incident bij de Bank Nederlandse Gemeenten (BNG) geen uitkeringen ...</description>
-      <link>https://www.security.nl/posting/967747/Gemeenten+kunnen+door+security-incident+bij+BNG+geen+uitkeringen+uitbetalen?channel=rss</link>
-      <guid>https://www.security.nl/posting/967747/Gemeenten+kunnen+door+security-incident+bij+BNG+geen+uitkeringen+uitbetalen</guid>
-      <pubDate>Tue, 29 Dec 2026 09:13:36 +0100</pubDate>
+      <title>Red Hat haalt Ansible Galaxy offline wegens security-incident</title>
+      <description>Red Hat heeft Ansible Galaxy wegens een security-incident offline gehaald. Aanvallers wisten de productie-infrastructuur van ...</description>
+      <link>https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident?channel=rss</link>
+      <guid>https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident</guid>
+      <pubDate>Tue, 29 Dec 2026 15:05:36 +0100</pubDate>
     </item>
   </channel>
 </rss>
